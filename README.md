@@ -1,58 +1,23 @@
 # Aadhil Nandan M
 
-Computer Science student and software developer focused on full-stack development and applied AI.
+I build web apps and AI tools for students and small businesses in Thrissur, Kerala. I study computer science at Jyothi Engineering College (2025–2029) and run SnapProject, a campus printing service.
 
-I build working software rather than isolated exercises — from a full-stack AI-assisted platform built for the NASA Space Apps Challenge to an operational, real-world student service. I am currently deepening my skills in backend architecture, databases, and production-level AI application design.
+**Open to remote, part-time internships in full-stack development and AI automation.**
 
-## Focus Areas
+[Portfolio](https://aadhilnandanm.netlify.app/) · [Résumé](https://aadhilnandanm.netlify.app/resume) · [LinkedIn](https://www.linkedin.com/in/aadhil-nandan/) · [Email](mailto:aadhilnandan.dev@gmail.com)
 
-- Full-stack web development (Python, Flask, JavaScript)
-- Applied AI: LLM integration and context-grounded assistants
-- Backend architecture and API design
-- Automation and internal tooling
-- Data-driven applications
+## Selected work
 
-## Technical Stack
+| Project | What I built | Try it |
+| --- | --- | --- |
+| [EventOS](https://github.com/AadhilNandan/Event-Management) | A Django and PostgreSQL event platform with four roles, QR check-in and a fallback for the Gemini assistant. Built during my Infosys Springboard internship. | [Walkthrough](https://aadhilnandanm.netlify.app/work/eventos) |
+| [AstraLens](https://github.com/AadhilNandan/AstraLens-Hackathon) | A Python image-tiling pipeline and Flask backend for a lunar map with 9,199 features and a Gemini assistant grounded in lunar records. | [Explore the Moon](https://astralens.netlify.app/) |
+| [KTU Points Checker](https://github.com/AadhilNandan/ktu-points-checker) | A React and TypeScript tool that reads PDFs and photos locally, then explains how activity points are calculated. | [Check a certificate](https://ktu-points-checker.vercel.app/) |
+| [SECTOR 17](https://github.com/AadhilNandan/Sector-17) | An 18-stage Europa mission simulator in React and Three.js. Players balance trajectory, power and thermal constraints. | [Plan a mission](https://sector-17.vercel.app/) |
+| [College Navigator](https://github.com/AadhilNandan/College-Navigator) | A Java shortest-path engine for a 48-node campus map with a pixel-art web interface. | [Find a room](https://college-navigator-sepia.vercel.app/) |
 
-**Languages:** Python, JavaScript, HTML, CSS
+## Beyond the demos
 
-**Frameworks & Libraries:** Flask, Flask-CORS
-
-**AI / ML:** Google Gemini API, prompt engineering, context-grounded Q&A systems
-
-**Tools:** Git, GitHub, Gunicorn, python-dotenv
-
-## Featured Projects
-
-### AstraLens
-Full-stack platform built for the NASA Space Apps Challenge 2025, combining a tile-based lunar map viewer with an AI assistant grounded in a structured lunar dataset. The backend serves a slippy-map tile pyramid and exposes a query endpoint where user questions are answered strictly from a curated knowledge base rather than open-domain model knowledge.
-
-Stack: Python, Flask, JavaScript, Google Gemini API
-
-[View Repository](https://github.com/AadhilNandan/AstraLens-Hackathon)
-
-### Student Management System
-Desktop application for managing student records, built with Python and CustomTkinter.
-
-Stack: Python, CustomTkinter
-
-[View Repository](https://github.com/AadhilNandan/Student-Management-Program)
-
-### Personal Website
-Personal portfolio site showcasing projects and background.
-
-Stack: HTML, CSS, JavaScript
-
-[View Repository](https://github.com/AadhilNandan/My-website)
-
-## Currently Learning
-
-- Backend architecture and system design
-- Database design
-- AI application engineering
-- Deployment and cloud fundamentals
-
-## Contact
-
-LinkedIn: https://www.linkedin.com/in/aadhil-nandan/
-Portfolio: https://aadhilnandan.netlify.app
+- I led NASA Space Apps teams in 2025 and 2026 and was a finalist in the 2026 Shaastra Smart City Challenge at IIT Madras.
+- I built [Class Rep OS](https://aadhilnandanm.netlify.app/work/class-rep-os) for a class of 64 students to track submissions, manage collections and send reminders.
+- I use my own Flask and SQLite billing software to run SnapProject.
